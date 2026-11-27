@@ -339,7 +339,11 @@ const projectDetails = {
   studyflow: {
     title: "StudyFlow — Academic Operating System",
     banner: "images/project-studyflow-upload.png",
-    image: ["images/project-studyflow-upload.png"],
+    image: [
+      "screenshots/studyflow1.png",
+      "screenshots/studyflow2.png",
+      "screenshots/studyflow3.png",
+    ],
     description:
       "A production-grade academic management platform for college students and engineering undergraduates, built around a deterministic workload recovery engine, syllabus progress tracking, conflict-aware academic planning, and a synchronized focus room with real study analytics.",
     features: [
