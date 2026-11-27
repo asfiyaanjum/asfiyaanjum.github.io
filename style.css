@@ -1877,6 +1877,12 @@ body.light-theme .theme-toggle__moon {
   border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
+.modal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
 body.modal-open {
   overflow: hidden;
 }

@@ -336,6 +336,22 @@ const projectDetails = {
     ],
     tech: ["Python", "Data Analysis", "Tableau", "Visualization"],
   },
+  studyflow: {
+    title: "StudyFlow — Academic Operating System",
+    banner: "images/project-studyflow-upload.png",
+    image: ["images/project-studyflow-upload.png"],
+    description:
+      "A production-grade academic management platform for college students and engineering undergraduates, built around a deterministic workload recovery engine, syllabus progress tracking, conflict-aware academic planning, and a synchronized focus room with real study analytics.",
+    features: [
+      "Recovery Engine reschedules missed study sessions with explicit consent",
+      "Syllabus tracker with unit and topic level progress",
+      "Conflict detection across timetable, tasks, and focus windows",
+      "Pomodoro and Deep Focus timers synced to real analytics",
+    ],
+    tech: ["React", "TypeScript", "Supabase", "Tailwind CSS"],
+    github: "https://github.com/asfiyaanjum/StudyFlow",
+    live: "https://study-flow-live.vercel.app/",
+  },
 };
 
 const projectModal = document.getElementById("project-modal");
@@ -345,6 +361,9 @@ const modalDescription = document.getElementById("modal-description");
 const modalFeatures = document.getElementById("modal-features");
 const modalTech = document.getElementById("modal-tech");
 const modalShots = document.getElementById("modal-shots");
+const modalGithubLink = document.getElementById("modal-github-link");
+const modalLiveLink = document.getElementById("modal-live-link");
+const defaultGithubHref = "https://github.com/asfiyaanjum";
 
 function openProjectModal(projectKey) {
   const project = projectDetails[projectKey];
@@ -363,6 +382,19 @@ function openProjectModal(projectKey) {
   modalShots.innerHTML = project.image
     .map((shot) => `<img src="${shot}" alt="${project.title} screenshot">`)
     .join("");
+
+  if (modalGithubLink) {
+    modalGithubLink.href = project.github || defaultGithubHref;
+  }
+  if (modalLiveLink) {
+    if (project.live) {
+      modalLiveLink.href = project.live;
+      modalLiveLink.style.display = "inline-flex";
+    } else {
+      modalLiveLink.removeAttribute("href");
+      modalLiveLink.style.display = "none";
+    }
+  }
 
   projectModal.classList.add("open");
   projectModal.setAttribute("aria-hidden", "false");

@@ -656,6 +656,36 @@
                   </button>
                 </div>
               </article>
+              <article
+                class="swiper-slide project-card"
+                data-project="studyflow"
+                tabindex="0"
+                role="button"
+                aria-label="Open StudyFlow details"
+              >
+                <img
+                  src="images/project-studyflow-upload.png"
+                  alt="StudyFlow cinematic project banner"
+                />
+                <div class="project-card__shine"></div>
+                <div class="project-card__content">
+                  <span class="project-card__number">07</span>
+                  <h3>StudyFlow</h3>
+                  <p>
+                    Production-grade academic operating system for college
+                    students, with a deterministic workload recovery engine,
+                    syllabus tracking, and a synchronized focus room.
+                  </p>
+                  <div class="tags">
+                    <span>React</span><span>TypeScript</span
+                    ><span>Supabase</span>
+                  </div>
+                  <button class="project-card__link" type="button">
+                    View Details
+                    <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+                  </button>
+                </div>
+              </article>
             </div>
             <div class="project-controls">
               <button
@@ -802,15 +832,29 @@
             <h3>Project screenshots</h3>
             <div class="modal-shots" id="modal-shots"></div>
           </div>
-          <a
-            href="https://github.com/asfiyaanjum"
-            target="_blank"
-            rel="noreferrer"
-            class="button button--primary modal-github"
-          >
-            GitHub Repository
-            <svg aria-hidden="true"><use href="#icon-github"></use></svg>
-          </a>
+          <div class="modal-links">
+            <a
+              href="https://github.com/asfiyaanjum"
+              target="_blank"
+              rel="noreferrer"
+              class="button button--primary modal-github"
+              id="modal-github-link"
+            >
+              GitHub Repository
+              <svg aria-hidden="true"><use href="#icon-github"></use></svg>
+            </a>
+            <a
+              href="#"
+              target="_blank"
+              rel="noreferrer"
+              class="button button--ghost modal-live"
+              id="modal-live-link"
+              style="display: none"
+            >
+              Live Demo
+              <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+            </a>
+          </div>
         </div>
       </article>
     </div>
